@@ -24,6 +24,14 @@ Goal Tracker: Set specific targets like "New Laptop" or "Travel Fund."
 
 Real-time Transfer: Users can "move" money from their wallet balance to a specific goal.
 
+## Data Deletion
+This app stores all user data (Name and Financial Transactions) locally on the user's device using SQLite and AsyncStorage. We do not store any data on our servers.
+To delete all your data from the app, you can:
+1. Go to **Settings > Apps > Personal Accounting** on your Android device.
+2. Select **Storage & Cache**.
+3. Tap on **Clear Data** or **Clear Storage**.
+4. Alternatively, **Uninstalling the app** will also permanently delete all your data.
+
 Visual Progress: Dynamic progress bars that change color as you get closer to your target.
 
 Celebration: An interactive alert when a goal is successfully completed.
